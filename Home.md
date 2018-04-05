@@ -72,7 +72,7 @@
 		</tr>
 		<tr>
 			<td colspan="2">
-				Aqui va la biografia
+				Ingeniero de sistemas, especialista en minería de datos, con más de 8 años de experiencia en desarrollo de software en tecnologías .net
 			</td>
 		</tr>
 		<tr>
