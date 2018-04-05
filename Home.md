@@ -37,7 +37,7 @@
 	<tbody>
 		<tr>
 			<td>
-				Aqui va la foto
+				![Efrain Aperador](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/efrain_aperador.jpg)
 			</td>
 			<td><b>Efrain Aperador Mancipe</b></td>
 		</tr>
