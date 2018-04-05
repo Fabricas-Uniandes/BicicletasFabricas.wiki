@@ -66,7 +66,7 @@
 	<tbody>
 		<tr>
 			<td>
-				Aqui va la foto
+				[[https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/Jairo_Ruano.jpg|alt=octocat]]
 			</td>
 			<td><b>Jairo Alberto Ruano</b></td>
 		</tr>
