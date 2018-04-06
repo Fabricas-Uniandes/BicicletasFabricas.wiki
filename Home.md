@@ -98,13 +98,13 @@
 	<tbody>
 		<tr>
 			<td>
-				Aqui va la foto
+				[[https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/foto_julian_osorio.jpg|alt=octocat]]
 			</td>
-			<td><b>Julian Osorio</b></td>
+			<td><b>Julián Osorio</b></td>
 		</tr>
 		<tr>
 			<td colspan="2">
-				Aqui va la biografia
+				Ingeniero de Sistemas y Computación de la Universidad del Quindío. Con 8 años de experiencia en desarrollo de aplicaciones back con genexus, java, y .Net.    
 			</td>
 		</tr>
 		<tr>
