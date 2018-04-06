@@ -98,7 +98,7 @@
 	<tbody>
 		<tr>
 			<td>
-				[[https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/foto_julian_osorio.jpg|alt=octocat]]
+				[[https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/julian_osorio.jpg|alt=octocat]]
 			</td>
 			<td><b>Julián Osorio</b></td>
 		</tr>
