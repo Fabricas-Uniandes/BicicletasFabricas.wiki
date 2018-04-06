@@ -8,7 +8,7 @@
 	<tbody>
 		<tr>
 			<td>
-				Aqui va la foto
+				[[https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/Camilo_Forero.jpg|alt=octocat]]
 			</td>
 			<td><b>Camilo Forero</b></td>
 		</tr>
