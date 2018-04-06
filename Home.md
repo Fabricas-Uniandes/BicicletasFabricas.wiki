@@ -7,7 +7,7 @@
 <table>
 	<tbody>
 		<tr>
-			<td style="width:50%">
+			<td>
 				[[https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/integrantes/Camilo_Forero_G.jpg|alt=octocat]]
 			</td>
 			<td><b>Camilo Forero</b></td>
