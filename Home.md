@@ -14,7 +14,7 @@
 		</tr>
 		<tr>
 			<td colspan="2">
-				Aqui va la biografia
+				Soy Ingeniero Eléctrico, con experiencia de más de 7 años en desarrollo de software en aplicaciones web, de escritorio y moviles. Especialista en backend con tecnologias .net.
 			</td>
 		</tr>
 		<tr>
