@@ -122,7 +122,7 @@
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| CU008 |
-|Nombre caso de uso:| Crear Usuario |
+|Nombre caso de uso:| Retirar Bicicleta|
 |Autor: | Jairo Ruano |
 |Actor:| Biciusuario |
 |Resumen:| El actor Retira una bicicleta disponible para su uso |
@@ -133,4 +133,52 @@
 |                        | 4. Se valida si el usuario no tiene multas pendientes que no le permitan realizar el prestamo.|
 |                        | 5. Se actualiza el inventario de Bicicletas disponibles.|
 |                        | 6. Se registra la salida de la bicicleta.|
+|Caminos de excepci&oacute;n | |
+
+### CU Retirar Accesorio
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU009 |
+|Nombre caso de uso:| Retirar Accesorio|
+|Autor: | Jairo Ruano |
+|Actor:| Biciusuario |
+|Resumen:| El actor Retira un accesorio disponible para su uso |
+|Precondici&oacute;n: | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. Se Valida si hay accesorios disponibles en ese punto de entrega.|
+|                        | 3. Si es necesario, se valida si el usuario ha realizado el pago.|                        
+|                        | 4. Se valida si el usuario no tiene multas pendientes que no le permitan realizar el prestamo.|
+|                        | 5. Se actualiza el inventario de accesorios disponibles.|
+|                        | 6. Se registra la salida del accesorio.|
+|Caminos de excepci&oacute;n | |
+
+### CU Regresar Bicicleta
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU010 |
+|Nombre caso de uso:| Regresar Bicicleta|
+|Autor: | Jairo Ruano |
+|Actor:| Biciusuario |
+|Resumen:| El actor regresa una bicicleta que previamente pidio prestada|
+|Precondici&oacute;n: | El usuario tiene que tener al menos una bicicleta en uso |
+|Curso b&aacute;sico de eventos:| 1. El actor regresa la bicicleta.|
+|                        | 2. Se actualiza el inventario de bicicletas disponibles.|
+|                        | 3. Se registra el ingreso de la bicicleta.|
+|                        | 4. Si es necesario, se aplican multas al usuario.|                        
+|Caminos de excepci&oacute;n | |
+
+
+### CU Regresar Accesorio
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU011 |
+|Nombre caso de uso:| Regresar Accesorio|
+|Autor: | Jairo Ruano |
+|Actor:| Biciusuario |
+|Resumen:| El actor regresa un accesorio que previamente pidio prestado|
+|Precondici&oacute;n: | El usuario tiene que tener al menos un accesorio en uso |
+|Curso b&aacute;sico de eventos:| 1. El actor regresa el accesorio.|
+|                        | 2. Se actualiza el inventario de accesorios disponibles.|
+|                        | 3. Se registra el ingreso del accesorio.|
+|                        | 4. Si es necesario, se aplican multas al usuario.|                        
 |Caminos de excepci&oacute;n | |
