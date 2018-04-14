@@ -100,3 +100,21 @@
 |                        | 5. Se guardan cambios de Usuario.|
 |Postcondici&oacute;n:|  
 |Caminos de excepci&oacute;n | |
+
+
+## Módulo Interfaz
+
+### CU Ingresar a la Web
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU007 |
+|Nombre caso de uso:| Ingresar a la web |
+|Autor: | Julián Osorio |
+|Actor:| Usuario |
+|Resumen:| El actor ingresa a la aplicaci&oacute;n. |
+|Precondici&oacute;n: | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. El actor ingresa la URL de la aplicaci&oacute;n en el explorador.|
+|                        | 3. Se despliega la aplicaci&oacute;n  |                        
+|Postcondici&oacute;n:|  |
+|Caminos de excepci&oacute;n | |
