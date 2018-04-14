@@ -133,5 +133,4 @@
 |                        | 4. Se valida si el usuario no tiene multas pendientes que no le permitan realizar el prestamo.|
 |                        | 5. Se actualiza el inventario de Bicicletas disponibles.|
 |                        | 6. Se registra la salida de la bicicleta.|
-
 |Caminos de excepci&oacute;n | |
