@@ -127,9 +127,8 @@
 |Actor:| Biciusuario |
 |Resumen:| El actor Retira una bicicleta disponible para su usi |
 |Precondici&oacute;n: | |
-|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
-|                        | 2. El actor selecciona la opci&oacute;n de crear Usuario, y el formulario de registro se despliega.|
-|                        | 3. El actor digita la informaci&oacute;n del formulario de Usuario con los campos de: idNumber, password, name, email.|                        
-|                        | 4. Se guardan cambios de Usuario.|
-|Postcondici&oacute;n:|  |
+|Curso b&aacute;sico de eventos:| 1. |
+|                        | 2. |
+|                        | 3. |                        
+|                        | 4.|  |
 |Caminos de excepci&oacute;n | |
