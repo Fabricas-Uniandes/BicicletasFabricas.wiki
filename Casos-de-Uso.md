@@ -125,10 +125,13 @@
 |Nombre caso de uso:| Crear Usuario |
 |Autor: | Jairo Ruano |
 |Actor:| Biciusuario |
-|Resumen:| El actor Retira una bicicleta disponible para su usi |
+|Resumen:| El actor Retira una bicicleta disponible para su uso |
 |Precondici&oacute;n: | |
-|Curso b&aacute;sico de eventos:| 1. |
-|                        | 2. |
-|                        | 3. |                        
-|                        | 4.|  |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaci&oacute;n.|
+|                        | 2. Se Valida si hay bicicletas disponibles en ese punto de entrega.|
+|                        | 3. Si es necesario, se valida si el usuario ha realizado el pago.|                        
+|                        | 4. Se valida si el usuario no tiene multas pendientes que no le permitan realizar el prestamo.|
+|                        | 5. Se actualiza el inventario de Bicicletas disponibles.|
+|                        | 6. Se registra la salida de la bicicleta.|
+
 |Caminos de excepci&oacute;n | |
