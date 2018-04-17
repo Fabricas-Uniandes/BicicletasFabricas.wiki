@@ -191,3 +191,8 @@
 ## Módulo Pagos
 
 ![Pagos](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/Pagos.png)
+
+
+## Módulo Gamification & Bonificaciones
+
+![Pagos](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/Gamification.png)
