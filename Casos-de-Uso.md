@@ -187,3 +187,7 @@
 |                        | 3. Se registra el ingreso del accesorio.|
 |                        | 4. Si es necesario, se aplican multas al usuario.|                        
 |Caminos de excepci&oacute;n | |
+
+## Módulo Pagos
+
+![Pagos](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/Pagos.png)
