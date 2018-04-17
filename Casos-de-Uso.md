@@ -118,6 +118,11 @@
 |                        | 3. Se despliega la aplicaci&oacute;n  |                        
 |Postcondici&oacute;n:|  |
 |Caminos de excepci&oacute;n | |
+
+## Módulo Prestamos
+
+![Prestamos](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/Prestamos.png)
+
 ### CU Retirar Bicicleta
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
