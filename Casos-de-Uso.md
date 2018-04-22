@@ -192,6 +192,51 @@
 
 ![Pagos](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/Pagos.png)
 
+### CU Pagar Con Efectivo
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU012 |
+|Nombre caso de uso:| Pagar Con Efectivo|
+|Autor: | Camilo Forero |
+|Actor:| Biciusuario |
+|Resumen:| El actor realiza el pago del alquiler con efectivo, este pago es debidamente validado, por multas y 
+comportamiento del actor|
+|Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de
+las mismas |
+|Curso b&aacute;sico de eventos:| 1. El actor entrega el efectivo que se genera en la factura|
+|                        | 2. Se actor retira la bicicleta alquilada|
+|                        | 3. Se actualiza el inventario de bicicletas disponibles.|
+|Caminos de excepci&oacute;n | |
+
+### CU Pagar Con Tarjeta de Credito
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU013 |
+|Nombre caso de uso:| Pagar Con Tarjeta de Credito|
+|Autor: | Camilo Forero |
+|Actor:| Biciusuario |
+|Resumen:| El actor realiza el pago del alquiler con tarjeta de credito, este pago es debidamente validado, por multas y comportamiento del actor|
+|Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de las mismas. Adicionalmente debe poseer una tarjeta de credito vigente, propia y con cupo suficiente para la cancelaciòn de la factura. |
+|Curso b&aacute;sico de eventos:| 1. El actor puede realizar el pago por internet o directamente en el punto donde retirara la bicicleta.|
+|                        | 2. Se actor retira la bicicleta alquilada|
+|                        | 3. Se actualiza el inventario de bicicletas disponibles.|
+|Caminos de excepci&oacute;n | |
+
+
+### CU Pagar Con PSE
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU014 |
+|Nombre caso de uso:| Pagar Con PSE|
+|Autor: | Camilo Forero |
+|Actor:| Biciusuario |
+|Resumen:| El actor realiza el pago del alquiler con tarjeta debito, este pago es debidamente validado, por multas y comportamiento del actor|
+|Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de las mismas. Adicionalmente debe poseer una tarjeta de debito vigente, propia y con cupo suficiente para la cancelaciòn de la factura. |
+|Curso b&aacute;sico de eventos:| 1. El actor puede realizar el pago por internet o directamente en el punto donde retirara la bicicleta.|
+|                        | 2. Se actor retira la bicicleta alquilada|
+|                        | 3. Se actualiza el inventario de bicicletas disponibles.|
+|Caminos de excepci&oacute;n | |
+
 
 ## Módulo Gamification & Bonificaciones
 
