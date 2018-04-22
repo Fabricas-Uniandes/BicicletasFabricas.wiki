@@ -202,9 +202,10 @@
 |Resumen:| El actor realiza el pago del alquiler con efectivo, este pago es debidamente validado, por multas y comportamiento del actor|
 |Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de las mismas |
 |Curso b&aacute;sico de eventos:| 1. El actor entrega el efectivo que se genera en la factura|
-|                        | 2. Se actor retira la bicicleta alquilada|
+|                        | 2. El actor retira la bicicleta alquilada|
 |                        | 3. Se actualiza el inventario de bicicletas disponibles.|
 |Caminos de excepci&oacute;n | |
+
 
 ### CU Pagar Con Tarjeta de Credito
 | Item | Descripci&oacute;n |
@@ -216,7 +217,7 @@
 |Resumen:| El actor realiza el pago del alquiler con tarjeta de credito, este pago es debidamente validado, por multas y comportamiento del actor|
 |Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de las mismas. Adicionalmente debe poseer una tarjeta de credito vigente, propia y con cupo suficiente para la cancelaciòn de la factura. |
 |Curso b&aacute;sico de eventos:| 1. El actor puede realizar el pago por internet o directamente en el punto donde retirara la bicicleta.|
-|                        | 2. Se actor retira la bicicleta alquilada|
+|                        | 2. El actor retira la bicicleta alquilada|
 |                        | 3. Se actualiza el inventario de bicicletas disponibles.|
 |Caminos de excepci&oacute;n | |
 
@@ -231,7 +232,7 @@
 |Resumen:| El actor realiza el pago del alquiler con tarjeta debito, este pago es debidamente validado, por multas y comportamiento del actor|
 |Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de las mismas. Adicionalmente debe poseer una tarjeta de debito vigente, propia y con cupo suficiente para la cancelaciòn de la factura. |
 |Curso b&aacute;sico de eventos:| 1. El actor puede realizar el pago por internet o directamente en el punto donde retirara la bicicleta.|
-|                        | 2. Se actor retira la bicicleta alquilada|
+|                        | 2. El actor retira la bicicleta alquilada|
 |                        | 3. Se actualiza el inventario de bicicletas disponibles.|
 |Caminos de excepci&oacute;n | |
 
@@ -253,3 +254,79 @@
 ## Módulo Gamification & Bonificaciones
 
 ![Pagos](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/Gamification.png)
+
+### CU Ver retos programados y su avance
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU016 |
+|Nombre caso de uso:| Ver retos programados y su avance|
+|Autor: | Camilo Forero |
+|Actor:| Biciusuario/Administrador |
+|Resumen:| El actor puede visualizar los retos que vigentes y su avance en cada uno de ellos|
+|Precondici&oacute;n: | El actor debe tener un usuario valido, haber aceptado las condiciones y tener activo el modulo de gamificaciòn.|
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
+|                        | 2. El actor acepta las condiciones de uso de la aplicaciòn, activando asi el modulo de gamificaciòn.|
+|                        | 3. El actor observa los retos que tiene vigentes y su progreso en cada uno de ellos. | |
+|Caminos de excepci&oacute;n | |
+
+
+### CU Crear retos
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU017 |
+|Nombre caso de uso:| Crear retos|
+|Autor: | Camilo Forero |
+|Actor:| Biciusuario/Administrador |
+|Resumen:| El actor puede proponer retos, si el actor que los propone es el administrador, estos seran creados automaticamente, pero si son propuestos por un biciusuario, estos seran sometidos a una validaciòn y aprobaciòn de los administradores de la aplicaciòn.|
+|Precondici&oacute;n: | El actor debe tener una sesion vigente.|
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn |
+|                        | 2. El actor ingresa el reto propuesto a la aplicaciòn.|
+|Caminos de excepci&oacute;n | 3.1. Si el usuario es Administrador: el reto es automaticamente creado y lanzado en la aplicaciòn. |
+|                        | 3.2. Si el actor es un Biciusuario:el reto al ser creado es enviado al administrador para su validaciòn y posterior aprobaciòn.|
+
+
+
+### CU Aprobar retos
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU018 |
+|Nombre caso de uso:| Aprobar retos|
+|Autor: | Camilo Forero |
+|Actor:| Administrador |
+|Resumen:| El actor aprueba los retos enviados por los Biciusuarios|
+|Precondici&oacute;n: | El actor debe tener una sesion vigente.|
+|Curso b&aacute;sico de eventos:| 1. El actor recibe una notificaciòn, de nuevos retos enviados por los Biciusuarios|
+|                        | 2. El actor ingresa a la aplicaciòn|
+|                        | 3. El actor observa los retos propuestos por los Biciusuarios. | 
+|                        | 2. El actor aprueba los retos que cumplan con las condiciones preestablecidas.| |
+|Caminos de excepci&oacute;n | |
+
+
+### CU Ver catalogo de premios
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU019 |
+|Nombre caso de uso:| Ver catalogo de premios|
+|Autor: | Camilo Forero |
+|Actor:| Administrador |
+|Resumen:| El actor puede visualizar los retos que vigentes y su avance en cada uno de ellos|
+|Precondici&oacute;n: | El actor debe tener un usuario valido, haber aceptado las condiciones y tener activo el modulo de gamificaciòn.|
+|Curso b&aacute;sico de eventos:| 1. El actor acepta las condiciones de uso de la aplicaciòn, activando asi el modulo de gamificaciòn.|
+|                        | 2. El actor ingresa a la aplicaciòn|
+|                        | 3. El actor observa los retos que tiene vigentes y su progreso en cada uno de ellos. | |
+|Caminos de excepci&oacute;n | |
+
+
+### CU Seleccionar premios
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU020 |
+|Nombre caso de uso:| Seleccionar premios|
+|Autor: | Camilo Forero |
+|Actor:| Administrador |
+|Resumen:| El actor puede visualizar los retos que vigentes y su avance en cada uno de ellos|
+|Precondici&oacute;n: | El actor debe tener un usuario valido, haber aceptado las condiciones y tener activo el modulo de gamificaciòn.|
+|Curso b&aacute;sico de eventos:| 1. El actor acepta las condiciones de uso de la aplicaciòn, activando asi el modulo de gamificaciòn.|
+|                        | 2. El actor ingresa a la aplicaciòn|
+|                        | 3. El actor observa los retos que tiene vigentes y su progreso en cada uno de ellos. | |
+|Caminos de excepci&oacute;n | |
