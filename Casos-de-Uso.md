@@ -199,10 +199,8 @@
 |Nombre caso de uso:| Pagar Con Efectivo|
 |Autor: | Camilo Forero |
 |Actor:| Biciusuario |
-|Resumen:| El actor realiza el pago del alquiler con efectivo, este pago es debidamente validado, por multas y 
-comportamiento del actor|
-|Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de
-las mismas |
+|Resumen:| El actor realiza el pago del alquiler con efectivo, este pago es debidamente validado, por multas y comportamiento del actor|
+|Precondici&oacute;n: | El actor no debe tener multas pendiente (en caso de tener multas pendientes estas seran cargadas a la factura) y registrar un correcto comportamiento con el uso de las mismas |
 |Curso b&aacute;sico de eventos:| 1. El actor entrega el efectivo que se genera en la factura|
 |                        | 2. Se actor retira la bicicleta alquilada|
 |                        | 3. Se actualiza el inventario de bicicletas disponibles.|
@@ -236,6 +234,20 @@ las mismas |
 |                        | 2. Se actor retira la bicicleta alquilada|
 |                        | 3. Se actualiza el inventario de bicicletas disponibles.|
 |Caminos de excepci&oacute;n | |
+
+
+### CU Pagar Con Convenios
+| Item | Descripci&oacute;n |
+|----------------------|-------------------------------------------|
+|Id caso de uso:| CU015 |
+|Nombre caso de uso:| Pagar Con Convenios|
+|Autor: | Camilo Forero |
+|Actor:| Biciusuario |
+|Resumen:| Extensibildad|
+|Precondici&oacute;n: | Extensibilidad|
+|Curso b&aacute;sico de eventos:| |
+|Caminos de excepci&oacute;n | |
+
 
 
 ## Módulo Gamification & Bonificaciones
