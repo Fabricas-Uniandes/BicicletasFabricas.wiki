@@ -298,7 +298,7 @@
 |Curso b&aacute;sico de eventos:| 1. El actor recibe una notificaciòn, de nuevos retos enviados por los Biciusuarios|
 |                        | 2. El actor ingresa a la aplicaciòn|
 |                        | 3. El actor observa los retos propuestos por los Biciusuarios. | 
-|                        | 2. El actor aprueba los retos que cumplan con las condiciones preestablecidas.| |
+|                        | 4. El actor aprueba los retos que cumplan con las condiciones preestablecidas.| |
 |Caminos de excepci&oacute;n | |
 
 
@@ -308,12 +308,11 @@
 |Id caso de uso:| CU019 |
 |Nombre caso de uso:| Ver catalogo de premios|
 |Autor: | Camilo Forero |
-|Actor:| Administrador |
-|Resumen:| El actor puede visualizar los retos que vigentes y su avance en cada uno de ellos|
+|Actor:| Biciusuario |
+|Resumen:| El actor puede visualizar los premios vigentes|
 |Precondici&oacute;n: | El actor debe tener un usuario valido, haber aceptado las condiciones y tener activo el modulo de gamificaciòn.|
-|Curso b&aacute;sico de eventos:| 1. El actor acepta las condiciones de uso de la aplicaciòn, activando asi el modulo de gamificaciòn.|
-|                        | 2. El actor ingresa a la aplicaciòn|
-|                        | 3. El actor observa los retos que tiene vigentes y su progreso en cada uno de ellos. | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn|
+|                        | 2. El actor ingresa al catalogo de la aplicaciòn| |
 |Caminos de excepci&oacute;n | |
 
 
@@ -324,9 +323,12 @@
 |Nombre caso de uso:| Seleccionar premios|
 |Autor: | Camilo Forero |
 |Actor:| Administrador |
-|Resumen:| El actor puede visualizar los retos que vigentes y su avance en cada uno de ellos|
+|Resumen:| El actor puede seleccionar los premios que le gusten y para los cuales sus puntos sean suficientes|
 |Precondici&oacute;n: | El actor debe tener un usuario valido, haber aceptado las condiciones y tener activo el modulo de gamificaciòn.|
-|Curso b&aacute;sico de eventos:| 1. El actor acepta las condiciones de uso de la aplicaciòn, activando asi el modulo de gamificaciòn.|
-|                        | 2. El actor ingresa a la aplicaciòn|
-|                        | 3. El actor observa los retos que tiene vigentes y su progreso en cada uno de ellos. | |
+|Curso b&aacute;sico de eventos:| 1. El actor ingresa a la aplicaciòn.|
+|                        | 2. El actor ingresa al catalogo de la aplicaciòn|
+|                        | 3. El actor selecciona el premio que desea. | 
+|                        | 4. El actor acepta que le sean descontados los puntos definidos para el premio.| 
+|                        | 5. Los puntos son descontados de la cuenta del actor.| 
+|                        | 6. Se genera una orden para el envio del premio al actor| |
 |Caminos de excepci&oacute;n | |
