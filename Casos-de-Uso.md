@@ -1,5 +1,7 @@
 ## Módulo Usuarios
 
+![Usuarios](https://github.com/Fabricas-Uniandes/BicicletasFabricas/blob/master/Casos%20de%20Uso/modulo%20usuarios.png)
+
 ### CU Crear usuario
 | Item | Descripci&oacute;n |
 |----------------------|-------------------------------------------|
